@@ -1,9 +1,10 @@
 package de.upteams.tasktracker.user.util;
 
-import de.upteams.tasktracker.user.dto.response.UserResponseDto;
-import de.upteams.tasktracker.user.entity.AppUser;
-import de.upteams.tasktracker.user.entity.ConfirmationStatus;
-import de.upteams.tasktracker.user.entity.Role;
+import de.upteams.carrental.user.dto.response.UserResponseDto;
+import de.upteams.carrental.user.entity.AppUser;
+import de.upteams.carrental.user.entity.ConfirmationStatus;
+import de.upteams.carrental.user.entity.Role;
+import de.upteams.carrental.user.util.AppUserMapper;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
