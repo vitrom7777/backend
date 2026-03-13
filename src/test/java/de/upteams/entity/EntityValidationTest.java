@@ -1,7 +1,7 @@
 package de.upteams.entity;
 
-import de.upteams.tasktracker.user.entity.AppUser;
-import de.upteams.tasktracker.utils.BaseEntity;
+import de.upteams.carrental.user.entity.AppUser;
+import de.upteams.carrental.utils.BaseEntity;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import org.apache.commons.lang3.StringUtils;
