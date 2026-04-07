@@ -2,12 +2,16 @@ spring:
   application:
     name: Car Rental
   datasource:
-    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:car_rental}
-    username: ${DB_USERNAME:admin}
-    password: ${DB_PASSWORD:myadmin}
-    driver-class-name: com.mysql.cj.jdbc.Driver
+#    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:car_rental}
+#    username: ${DB_USERNAME:admin}
+#    password: ${DB_PASSWORD:myadmin}
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+  url: jdbc:mysql://3306:localhost}:${DB_PORT:3306}/${DB_NAME:car_rental}
+username: ${DB_USERNAME:root}
+password: ${DB_PASSWORD:1111}
+driver-class-name: com.mysql.cj.jdbc.Driver
 
-  jpa:
+jpa:
     database-platform: org.hibernate.dialect.MySQL8Dialect
     hibernate:
       ddl-auto: update
@@ -15,7 +19,7 @@ spring:
     properties:
       hibernate:
         format_sql: true
-  mail:
+mail:
     username: ${EMAIL_USERNAME:fake}
     password: ${EMAIL_PASSWORD:fake}
     host: smtp.gmail.com
